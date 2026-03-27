@@ -1,6 +1,6 @@
 # CodingStandard
 
-Soupis firemního coding standardu pro PHP programátory v nástroji [PHP CodeSniffer](https://github.com/squizlabs/PHP_CodeSniffer).
+Soupis firemního coding standardu pro PHP programátory v nástroji [PHP CodeSniffer](https://github.com/PHPCSStandards/PHP_CodeSniffer).
 
 ## Jak začít používat na svém projektu
 
